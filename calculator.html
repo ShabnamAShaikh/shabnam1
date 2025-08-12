@@ -1,0 +1,46 @@
+<html>
+    <head>
+        <title>Calculator</title>
+         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+         <script src="c.js"></script> 
+         <link rel="stylesheet" href="c.css">
+    
+        </head>
+    <body>
+        <div class="container">
+            <div class="panel panel-primary">
+                <div class="panel panel-heading">
+                    Claculator
+                </div>
+                <div class="panel-body ">
+                    <div class="form-group col-md-6">
+                        <label for="" > First Number</label>
+                        <input type="text" id="first" class="form-control" >
+                    </div>
+                    <div class="form-group col-md-6">    
+                        <label for="" > Second  Number</label>
+                        <input type="text" id="second"class="form-control">
+                    </div>
+                    <div style="text-align: center;">
+                    <button class="btn-success" onClick="calc('add')">
+                      <span class=" glyphicon glyphicon-plus"></span>  
+                    </button>
+                    <button class="btn-danger" onClick =" calc('sub')">
+                      <span class=" glyphicon glyphicon-minus"></span>  
+                    </button>
+                     <button class="btn-primary "onClick="calc('mul')">
+                      <span class=" glyphicon glyphicon-star"></span>  
+                    </button>
+                     <button class="btn-danger "onClick="calc('div')">
+                      <span class=" glyphicon glyphicon-dash"></span>  
+                    </button>
+
+                    <p class="output"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
